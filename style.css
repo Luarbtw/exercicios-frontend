@@ -1,0 +1,86 @@
+body {
+    font-family: JetBrains mono;
+    background-color: #101420;
+    margin: 0;
+    padding: 20px;
+    }
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    }
+
+.container {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    margin: 30px auto;
+    width: 50%;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+.MIBR {
+    background-color: rgb(15, 34, 89);
+}
+
+.NRG {
+    background-color: #b63506 ;
+}
+
+.FURIA {
+    background-color: #1d1d1d;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e5e5e5;
+    }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    }
+
+th {
+    background-color: #eaeaea;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    }
+
+td {
+    text-align: center;
+    padding: 15px;
+    background-color: #ddd;
+    border-bottom: 1px solid #eee;
+    text-shadow: 2px 0px 10px#a4a0a0 ;
+    }
+
+img {
+    width: 70px;
+    height: 70px;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    }
+
+.lista-container {
+    background-color: white;
+    padding: 20px;
+    margin: 30px auto;
+    width: 60%;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+ul {
+    padding-left: 20px;
+    color: #ffffff;
+    text-align: center;
+    list-style: none;
+    }
+
+li {
+    font-style: italic;
+    font-weight: 700;
+}
